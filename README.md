@@ -67,7 +67,21 @@ gay --help                      # Show gay aliases + native agy help
 ```
 
 <details>
-<summary><strong>Other install &amp; uninstall options</strong></summary>
+<summary><strong>Upgrade, custom install &amp; uninstall</strong></summary>
+
+Upgrade `gay-cli` (`gay update` passes straight through to `agy update` to update `agy` itself):
+
+```sh
+brew update && brew upgrade gay                                                 # Homebrew
+curl -fsSL https://raw.githubusercontent.com/daftAI2026/gay-cli/main/install.sh | sh   # macOS / Linux script
+npm install -g github:daftAI2026/gay-cli                                        # npm
+```
+
+Upgrade on Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/daftAI2026/gay-cli/main/install.ps1 | iex
+```
 
 Install to a custom directory on macOS / Linux:
 

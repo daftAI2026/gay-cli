@@ -67,7 +67,21 @@ gay --help                      # 显示 gay 别名头部 + agy 原生帮助
 ```
 
 <details>
-<summary><strong>自定义路径与卸载方式</strong></summary>
+<summary><strong>升级、自定义路径与卸载方式</strong></summary>
+
+升级 `gay-cli`（注意：`gay update` 会原样透传给 `agy update` 用于升级 `agy` 本体）：
+
+```sh
+brew update && brew upgrade gay                                                 # Homebrew 安装方式
+curl -fsSL https://raw.githubusercontent.com/daftAI2026/gay-cli/main/install.sh | sh   # macOS / Linux 脚本安装方式
+npm install -g github:daftAI2026/gay-cli                                        # npm 安装方式
+```
+
+升级（Windows PowerShell）：
+
+```powershell
+irm https://raw.githubusercontent.com/daftAI2026/gay-cli/main/install.ps1 | iex
+```
 
 macOS / Linux 指定自定义安装目录：
 

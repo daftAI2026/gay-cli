@@ -32,6 +32,15 @@ If you are an AI agent asked to install `gay-cli`, explain each command to the u
 3. Verify installation:
    - Run `gay --help` and confirm it outputs `agy` usage help.
 
+## Upgrade
+
+`gay update` passes through to `agy update` (upgrades `agy` itself). To upgrade `gay-cli`, use the same channel used for installation:
+
+- Homebrew: `brew update && brew upgrade gay`
+- macOS / Linux script: `curl -fsSL https://raw.githubusercontent.com/daftAI2026/gay-cli/main/install.sh | sh`
+- Windows (PowerShell): `irm https://raw.githubusercontent.com/daftAI2026/gay-cli/main/install.ps1 | iex`
+- GitHub npm: `npm install -g github:daftAI2026/gay-cli`
+
 ## Command Mapping
 
 - `gay` -> `agy`
